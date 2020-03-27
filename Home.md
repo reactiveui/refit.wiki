@@ -1,1 +1,1 @@
-Welcome to the refit wiki!
+Welcome to Refit's documentation section.
